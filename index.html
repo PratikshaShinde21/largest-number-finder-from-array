@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Array Largest Number Finder</title>
+</head>
+<body>
+    <script>
+        const marks = [90, 99 , 89, 100, 67, 78];
+
+        let largeNum = marks[0];
+
+        for (let i = 0; i <marks.length; i++){
+            if (marks[i] > largeNum){
+                largeNum = marks[i];
+            }
+        }
+        console.log("large Number from array: " + largeNum);
+    </script>
+</body>
+</html>
